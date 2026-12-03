@@ -20,11 +20,11 @@ jobs:
     if: github.event_name == 'pull_request'
     runs-on: ubuntu-latest
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@2bc31a18949a77cd5f5bd452f24f00fbb507cdf6 # v0.0.41
+      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
         with:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+      - uses: actions/checkout@v7.0.1
       - run: bash tests/security-download.sh
       - run: bash scripts/test-list-all.bash
 
@@ -40,11 +40,11 @@ jobs:
 
     steps:
       - if: runner.os == 'Linux'
-        uses: cicd-sensor/cicd-sensor-action@2bc31a18949a77cd5f5bd452f24f00fbb507cdf6 # v0.0.41
+        uses: cicd-sensor/cicd-sensor-action@v0.0.41
         with:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
       - name: asdf plugin test
-        uses: asdf-vm/actions/plugin-test@b7bcd026f18772e44fe1026d729e1611cc435d47 # v4.0.1
+        uses: asdf-vm/actions/plugin-test@v4.0.1
         with:
           command: starship --version
