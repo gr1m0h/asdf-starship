@@ -23,4 +23,4 @@ jobs:
       contents: read
       pull-requests: read
   actionlint:
-    uses: gr1m0h/.github/.github/workflows/actions-pin-lint.yml@b5880910bb06c06c94f58a4faa31515eebcdca25 # v1.1.13
+    uses: gr1m0h/.github/.github/workflows/actions-pin-lint.yml@09fe4ecc80b444da84cf05cac10239db63fcf10f # v1.1.15
