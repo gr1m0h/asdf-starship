@@ -11,6 +11,7 @@ workflows:
         - 'actions/checkout@v7.0.1'
         - 'asdf-vm/actions@v4.0.1'
         - 'cicd-sensor/cicd-sensor-action@v0.0.41'
+    '.github/workflows/scorecard.yml': []
     '.github/workflows/security.yml': []
 dependencies:
     'actions/checkout@v7.0.1':
