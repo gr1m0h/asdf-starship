@@ -22,6 +22,8 @@ jobs:
           enable-attestation-artifact: 'false'
       - name: Checkout code
         uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - name: Install shellcheck and shfmt
         uses: asdf-vm/actions/install@v4.0.1
       - name: Run lint
