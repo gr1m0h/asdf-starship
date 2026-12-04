@@ -12,7 +12,7 @@ permissions: {}
 
 jobs:
   scorecard:
-    uses: gr1m0h/.github/.github/workflows/scorecard.yml@b83b72e9b394c16070a7eb0e0719caf7cf717174 # v1.1.21
+    uses: gr1m0h/.github/.github/workflows/scorecard.yml@99253f73c48e6c3c4bcafe98ae297b472224268d # v1.1.22
     permissions:
       contents: read
       security-events: write
