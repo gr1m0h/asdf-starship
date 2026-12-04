@@ -29,15 +29,6 @@ jobs:
 
   actionlint:
     if: github.event_name == 'push'
-    runs-on: ubuntu-latest
-    steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
-        with:
-          enable-html-report: 'false'
-          enable-attestation-artifact: 'false'
-      - name: Checkout code
-        uses: actions/checkout@v7.0.1
-      - name: Check workflow files
-        uses: docker://rhysd/actionlint:1.7.12@sha256:b1934ee5f1c509618f2508e6eb47ee0d3520686341fec936f3b79331f9315667
-        with:
-          args: -color
+    permissions:
+      contents: read
+    uses: gr1m0h/.github/.github/workflows/actions-pin-lint.yml@f5b90315948a65e4244af360323476b1efee3248 # v1.1.18
