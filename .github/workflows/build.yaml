@@ -25,6 +25,8 @@ jobs:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
       - uses: actions/checkout@v7.0.1
+        with:
+          persist-credentials: false
       - run: bash tests/security-download.sh
       - run: bash scripts/test-list-all.bash
 
