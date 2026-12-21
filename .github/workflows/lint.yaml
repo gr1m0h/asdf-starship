@@ -16,7 +16,7 @@ jobs:
   lint:
     runs-on: ubuntu-latest
     steps:
-      - uses: cicd-sensor/cicd-sensor-action@v0.0.41
+      - uses: cicd-sensor/cicd-sensor-action@v0.0.42
         with:
           enable-html-report: 'false'
           enable-attestation-artifact: 'false'
